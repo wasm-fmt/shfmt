@@ -8,7 +8,8 @@
 		"./esm": "./shfmt_esm.js",
 		"./node": "./shfmt_node.js",
 		"./bundler": "./shfmt.js",
-		"./web": "./shfmt_web.js"
+		"./web": "./shfmt_web.js",
+		"./factory": "./shfmt_factory.js"
 	},
 	"publish": {
 		"include": [

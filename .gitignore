@@ -21,6 +21,7 @@
 go.work
 
 shfmt.wasm
+shfmt.component.wasm
 *.tgz
 
 node_modules
